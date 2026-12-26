@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VÉRTICE | Administración</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #111;
+}
+
+header {
+  background: #111;
+  color: white;
+  padding: 25px 20px;
+}
+
+header h1 {
+  letter-spacing: 5px;
+  font-size: 27px;
+}
+
+header p {
+  color: #bbb;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+main {
+  max-width: 950px;
+  margin: auto;
+  padding: 20px;
+}
+
+h2 {
+  margin: 15px 0 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.card {
+  background: white;
+  padding: 22px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.card p {
+  color: #666;
+  font-size: 13px;
+}
+
+.card h3 {
+  font-size: 27px;
+  margin-top: 12px;
+}
+
+.menu {
+  background: white;
+  margin-top: 22px;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.menu p {
+  padding: 13px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.notice {
+  margin-top: 20px;
+  background: #fff;
+  border-left: 4px solid #111;
+  padding: 15px;
+  color: #555;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+footer {
+  text-align: center;
+  color: #777;
+  padding: 30px;
+  font-size: 12px;
+}
+
+@media (min-width: 650px) {
+  .cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>VÉRTICE</h1>
+  <p>PANEL DE ADMINISTRACIÓN</p>
+</header>
+
+<main>
+
+  <h2>Resumen general</h2>
+
+  <section class="cards">
+    <div class="card">
+      <p>Pedidos</p>
+      <h3>—</h3>
+    </div>
+
+    <div class="card">
+      <p>Ventas</p>
+      <h3>—</h3>
+    </div>
+
+    <div class="card">
+      <p>Productos</p>
+      <h3>—</h3>
+    </div>
+
+    <div class="card">
+      <p>Pendientes</p>
+      <h3>—</h3>
+    </div>
+  </section>
+
+  <section class="menu">
+    <h2>Administración</h2>
+    <p>📦 Gestión de pedidos</p>
+    <p>👕 Gestión de productos</p>
+    <p>📊 Control de ventas</p>
+    <p>📋 Inventario y stock</p>
+    <p>⚙️ Configuración de tienda</p>
+  </section>
+
+  <div class="notice">
+    Este es el diseño inicial. Los datos y las funciones de administración
+    se conectarán posteriormente a una base de datos protegida.
+  </div>
+
+</main>
+
+<footer>
+  VÉRTICE © 2026 — Administración
+</footer>
+
+</body>
+</html>
